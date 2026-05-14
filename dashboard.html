@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+  <div class="sidebar">
+    <h2>🚚 FastDelivery</h2>
+    <ul>
+      <li>🏠 Dashboard</li>
+      <li>📦 Orders</li>
+      <li>🚚 Tracking</li>
+      <li>⚙ Settings</li>
+      <li onclick="logout()">🚪 Logout</li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <h1>Welcome, Admin 👋</h1>
+
+    <div class="cards">
+      <div class="dash-card">
+        <h3>Total Orders</h3>
+        <p class="count">120</p>
+      </div>
+
+      <div class="dash-card">
+        <h3>Delivered</h3>
+        <p class="count">95</p>
+      </div>
+
+      <div class="dash-card">
+        <h3>Pending</h3>
+        <p class="count">25</p>
+      </div>
+    </div>
+
+    <h2 style="margin-top:30px;">Recent Orders</h2>
+
+    <table class="order-table">
+      <tr>
+        <th>ID</th>
+        <th>Status</th>
+        <th>Location</th>
+      </tr>
+
+      <tr>
+        <td>FD123</td>
+        <td>📦 Placed</td>
+        <td>Jaipur</td>
+      </tr>
+
+      <tr>
+        <td>FD456</td>
+        <td>🚚 Shipped</td>
+        <td>Delhi</td>
+      </tr>
+
+      <tr>
+        <td>FD789</td>
+        <td>🏃 Out for Delivery</td>
+        <td>Mumbai</td>
+      </tr>
+
+      <tr>
+        <td>FD999</td>
+        <td>✅ Delivered</td>
+        <td>Bangalore</td>
+      </tr>
+    </table>
+
+  </div>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

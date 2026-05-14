@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Delivery System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="map-bg"></div>
+
+  <nav>
+    <h2>🚚 FastDelivery</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#track">Track</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#steps">How It Works</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="home">
+
+    <p class="typing"></p>
+
+    <div id="track"></div>
+
+    <h1 class="glow-text">Fast & Reliable Delivery 🚚</h1>
+    <p>Track your order in real-time with smart system</p>
+
+    <div class="track-box">
+      <input type="text" id="trackInput" placeholder="Enter Tracking ID">
+      <button onclick="trackOrder()">Track</button>
+    </div>
+
+    <div id="statusBox"></div>
+
+    <div class="tracker">
+      <div class="road">
+        <div id="truck">🚚</div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="features fade">
+    <div class="card">
+      <h3>User Panel</h3>
+      <p>Register & track orders easily</p>
+    </div>
+
+    <div class="card">
+      <h3>Driver Panel</h3>
+      <p>Update delivery status</p>
+    </div>
+
+    <div class="card">
+      <h3>Admin Panel</h3>
+      <p>Manage complete system</p>
+    </div>
+  </section>
+
+  <section class="about fade" id="about">
+    <h2>About Our Service</h2>
+    <p>
+      FastDelivery is a smart logistics platform designed to provide real-time
+      tracking and seamless delivery management. Our system ensures fast,
+      secure, and reliable delivery across multiple locations.
+    </p>
+  </section>
+
+  <section class="steps fade" id="steps">
+    <h2>How It Works</h2>
+
+    <div class="step-box">
+      <div class="step">📦 Place Order</div>
+      <div class="step">🚚 Ship Product</div>
+      <div class="step">📍 Track Live</div>
+      <div class="step">✅ Delivered</div>
+    </div>
+  </section>
+
+  <section class="stats fade">
+    <div class="stat">
+      <h2>500+</h2>
+      <p>Orders Delivered</p>
+    </div>
+
+    <div class="stat">
+      <h2>100+</h2>
+      <p>Active Drivers</p>
+    </div>
+
+    <div class="stat">
+      <h2>50+</h2>
+      <p>Cities Covered</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 FastDelivery | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
